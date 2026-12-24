@@ -1,0 +1,47 @@
+export const columns = [
+  "symbol",
+  "name",
+  "sector",
+  "date",
+  "open",
+  "high",
+  "low",
+  "close",
+  "volume",
+];
+
+export const exampleRows = [
+  [
+    "ABC",
+    "ABC Corp",
+    "Technology",
+    "2026-01-05",
+    "101.20",
+    "103.45",
+    "100.80",
+    "102.90",
+    "184200",
+  ],
+  [
+    "ABC",
+    "XYZ Corp",
+    "Technology",
+    "2026-01-06",
+    "102.90",
+    "104.10",
+    "102.15",
+    "103.60",
+    "172950",
+  ],
+  [
+    "XYZ",
+    "XYZ Inc",
+    "Healthcare",
+    "2026-01-05",
+    "58.40",
+    "58.95",
+    "57.10",
+    "57.35",
+    "96400",
+  ],
+];
